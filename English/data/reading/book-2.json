@@ -1,0 +1,261 @@
+{
+  "bookId": "reading-2",
+  "bookName": "阅读理解 第二册",
+  "type": "reading",
+  "passages": [
+    {
+      "id": 1,
+      "title": "The Benefits of Bilingualism",
+      "difficulty": "easy",
+      "length": "medium",
+      "content": "Speaking more than one language is becoming increasingly valuable in today's globalized world. Beyond the obvious practical advantages in travel and career opportunities, research has revealed that bilingualism offers profound cognitive benefits.\n\nStudies have shown that bilingual individuals tend to have better executive function—the set of mental skills that include working memory, flexible thinking, and self-control. Bilinguals are constantly managing two language systems, which exercises the brain in a way similar to how physical exercise strengthens muscles.\n\nPerhaps most remarkably, bilingualism appears to delay the onset of dementia and Alzheimer's disease by an average of four to five years. Researchers believe that the mental effort required to switch between languages builds cognitive reserve, making the brain more resilient to age-related decline.\n\nChildren who grow up bilingual also demonstrate enhanced metalinguistic awareness—the ability to think about language as a system. This awareness often gives them an advantage in learning additional languages later in life and in understanding abstract concepts.",
+      "keyPhrases": [
+        {
+          "phrase": "executive function",
+          "meaning": "执行功能，大脑的高级认知能力，包括工作记忆、灵活思维和自我控制"
+        },
+        {
+          "phrase": "cognitive benefits",
+          "meaning": "认知方面的益处"
+        },
+        {
+          "phrase": "metalinguistic awareness",
+          "meaning": "元语言意识，即对语言本身的思考和理解能力"
+        },
+        {
+          "phrase": "cognitive reserve",
+          "meaning": "认知储备，大脑抵抗损伤和衰退的能力"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "point": "分词作定语",
+          "explanation": "the mental effort required to switch 中 required 是过去分词作后置定语，修饰 effort。"
+        },
+        {
+          "point": "比较结构",
+          "explanation": "in a way similar to how... 使用 similar to 进行比较，how 引导名词性从句。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "profound",
+          "meaning": "深刻的，深远的（形容词）"
+        },
+        {
+          "word": "onset",
+          "meaning": "开始，发作（名词）"
+        },
+        {
+          "word": "resilient",
+          "meaning": "有弹性的，能迅速恢复的（形容词）"
+        },
+        {
+          "word": "abstract",
+          "meaning": "抽象的（形容词）"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "What cognitive benefit does bilingualism provide according to the passage?",
+          "options": [
+            "Better eyesight",
+            "Improved executive function",
+            "Faster running speed",
+            "Increased appetite"
+          ],
+          "answer": 1,
+          "explanation": "文章第二段明确指出 bilingual individuals tend to have better executive function。"
+        },
+        {
+          "id": 2,
+          "question": "How does bilingualism affect the onset of dementia?",
+          "options": [
+            "It prevents it completely",
+            "It delays it by 4-5 years on average",
+            "It has no effect on dementia",
+            "It accelerates the onset"
+          ],
+          "answer": 1,
+          "explanation": "文章第三段说明双语能力 appears to delay the onset of dementia and Alzheimer's disease by an average of four to five years。"
+        },
+        {
+          "id": 3,
+          "question": "What is metalinguistic awareness?",
+          "options": [
+            "The ability to speak multiple languages",
+            "The ability to think about language as a system",
+            "The knowledge of grammar rules",
+            "The skill of fast reading"
+          ],
+          "answer": 1,
+          "explanation": "文章第四段定义 metalinguistic awareness 为 the ability to think about language as a system。"
+        },
+        {
+          "id": 4,
+          "question": "How does bilingualism help children with learning?",
+          "options": [
+            "It makes them physically stronger",
+            "It gives them an advantage in learning additional languages",
+            "It helps them memorize facts faster",
+            "It improves their handwriting"
+          ],
+          "answer": 1,
+          "explanation": "文章最后一段指出双语儿童 often gives them an advantage in learning additional languages later in life。"
+        },
+        {
+          "id": 5,
+          "question": "According to the passage, how does bilingualism exercise the brain?",
+          "options": [
+            "By memorizing vocabulary lists",
+            "By constantly managing two language systems",
+            "By reading books in two languages",
+            "By talking to native speakers"
+          ],
+          "answer": 1,
+          "explanation": "文章第二段说明 Bilinguals are constantly managing two language systems, which exercises the brain。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Quantum Computing Revolution",
+      "difficulty": "hard",
+      "length": "long",
+      "content": "Quantum computing represents a fundamental paradigm shift in how we process information. Unlike classical computers that use bits (0s and 1s) to perform calculations, quantum computers leverage the principles of quantum mechanics—specifically superposition and entanglement—to process information in ways that are impossible for traditional machines.\n\nAt the heart of quantum computing lies the quantum bit, or qubit. While a classical bit must be either 0 or 1, a qubit can exist in a superposition of both states simultaneously. This property allows quantum computers to explore multiple solutions to a problem at once, offering exponential speedups for certain types of calculations.\n\nThe potential applications of quantum computing are staggering. In cryptography, quantum computers could break many of the encryption systems that currently secure our digital communications, prompting researchers to develop quantum-resistant algorithms. In drug discovery, quantum simulations could model molecular interactions with unprecedented accuracy, potentially revolutionizing pharmaceutical development. Financial institutions are exploring quantum algorithms for portfolio optimization and risk analysis, while climate scientists hope to use quantum computers to create more accurate climate models.\n\nHowever, significant technical hurdles remain. Qubits are extremely fragile and susceptible to environmental noise—a phenomenon known as quantum decoherence. Maintaining the delicate quantum state requires cooling systems that operate near absolute zero temperature. Error correction in quantum systems is exponentially more complex than in classical systems, and building a fault-tolerant quantum computer with millions of qubits remains a formidable engineering challenge.\n\nDespite these obstacles, progress has been remarkable. Companies like IBM, Google, and Rigetti have developed quantum processors with increasing numbers of qubits. In 2019, Google claimed to have achieved quantum supremacy—performing a calculation that would be practically impossible for a classical supercomputer. While some researchers have contested this claim, it nonetheless represents a significant milestone in the journey toward practical quantum computing.",
+      "keyPhrases": [
+        {
+          "phrase": "quantum computing",
+          "meaning": "量子计算，利用量子力学原理进行信息处理的计算方式"
+        },
+        {
+          "phrase": "superposition",
+          "meaning": "量子叠加态，量子比特同时处于0和1的状态"
+        },
+        {
+          "phrase": "entanglement",
+          "meaning": "量子纠缠，两个粒子无论距离多远都保持关联的现象"
+        },
+        {
+          "phrase": "quantum decoherence",
+          "meaning": "量子退相干，量子态因环境干扰而丧失量子特性的现象"
+        },
+        {
+          "phrase": "quantum supremacy",
+          "meaning": "量子霸权/量子优越性，量子计算机在特定任务上超越经典计算机"
+        },
+        {
+          "phrase": "fault-tolerant",
+          "meaning": "容错的，能在部分组件故障时仍正常工作的系统"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "point": "Unlike 引导的对比结构",
+          "explanation": "Unlike classical computers that... 使用 Unlike 表示对比，that 引导定语从句修饰 computers。"
+        },
+        {
+          "point": "while 表示对比",
+          "explanation": "While a classical bit must be either 0 or 1 中 while 表示对比关系，而非时间关系。"
+        },
+        {
+          "point": "现在分词作结果状语",
+          "explanation": "offering exponential speedups 是现在分词短语作结果状语，表示量子计算带来的结果。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "paradigm",
+          "meaning": "范式，模式（名词）"
+        },
+        {
+          "word": "exponential",
+          "meaning": "指数的，呈指数增长的（形容词）"
+        },
+        {
+          "word": "staggering",
+          "meaning": "令人震惊的，大得惊人的（形容词）"
+        },
+        {
+          "word": "unprecedented",
+          "meaning": "前所未有的，史无前例的（形容词）"
+        },
+        {
+          "word": "susceptible",
+          "meaning": "易受影响的，敏感的（形容词）"
+        },
+        {
+          "word": "formidable",
+          "meaning": "令人敬畏的，难以克服的（形容词）"
+        },
+        {
+          "word": "contested",
+          "meaning": "有争议的，受到质疑的（动词 contest 的过去分词）"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "What fundamental principle allows qubits to process information differently from classical bits?",
+          "options": [
+            "Faster electricity",
+            "Superposition",
+            "Larger memory",
+            "Better cooling"
+          ],
+          "answer": 1,
+          "explanation": "文章第一段和第二段说明量子计算利用 superposition（叠加态）和 entanglement（纠缠），qubit 可以同时处于 0 和 1 的叠加态。"
+        },
+        {
+          "id": 2,
+          "question": "Which of the following is mentioned as a potential application of quantum computing?",
+          "options": [
+            "Social media algorithms",
+            "Drug discovery through molecular simulation",
+            "Video game graphics",
+            "Smartphone battery improvement"
+          ],
+          "answer": 1,
+          "explanation": "文章第三段提到 quantum simulations could model molecular interactions...potentially revolutionizing pharmaceutical development。"
+        },
+        {
+          "id": 3,
+          "question": "What is quantum decoherence?",
+          "options": [
+            "The process of cooling qubits",
+            "The loss of quantum properties due to environmental noise",
+            "The entanglement of multiple qubits",
+            "The error correction process"
+          ],
+          "answer": 1,
+          "explanation": "文章第四段定义 quantum decoherence 为 qubits 因 environmental noise 而失去量子特性的现象。"
+        },
+        {
+          "id": 4,
+          "question": "What did Google claim to achieve in 2019?",
+          "options": [
+            "The first commercial quantum computer",
+            "Quantum supremacy",
+            "A million-qubit processor",
+            "Perfect error correction"
+          ],
+          "answer": 1,
+          "explanation": "文章最后一段提到 In 2019, Google claimed to have achieved quantum supremacy。"
+        },
+        {
+          "id": 5,
+          "question": "What is the main challenge in building quantum computers according to the passage?",
+          "options": [
+            "Lack of funding",
+            "Qubits are fragile and susceptible to noise",
+            "Shortage of programmers",
+            "Quantum computers are too large"
+          ],
+          "answer": 1,
+          "explanation": "文章第四段指出 qubits are extremely fragile and susceptible to environmental noise，这是构建量子计算机的主要技术障碍。"
+        }
+      ]
+    }
+  ]
+}

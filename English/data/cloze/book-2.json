@@ -1,0 +1,197 @@
+{
+  "bookId": "cloze-2",
+  "bookName": "选词填空 第二册",
+  "type": "cloze",
+  "questions": [
+    {
+      "id": 1,
+      "sentence": "The scientist's discovery had a profound ______ on modern medicine.",
+      "options": [
+        "impact",
+        "effect",
+        "influence",
+        "impression"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "这位科学家的发现对现代医学产生了深远的影响。",
+      "grammar": "have a profound impact on 是常见搭配，表示「对...产生深远影响」。effect 用 have an effect on，influence 用 have an influence on，但 profound 与 impact 搭配最自然。",
+      "optionsExplanation": [
+        "impact：have an impact on，强调强烈、直接的影响，与 profound 搭配最佳。",
+        "effect：have an effect on，泛指影响，profound 也可搭配但不如 impact 常见。",
+        "influence：have an influence on，多指潜移默化的影响。",
+        "impression：印象，have an impression of 对...有印象，含义不符。"
+      ]
+    },
+    {
+      "id": 2,
+      "sentence": "He spoke ______ confidence about his team's chances of winning.",
+      "options": [
+        "with",
+        "in",
+        "by",
+        "for"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "他充满信心地谈论着队伍获胜的机会。",
+      "grammar": "speak with confidence 意为「充满信心地说」，with + 抽象名词表示方式/状态。in confidence 意为「秘密地」，含义不同。",
+      "optionsExplanation": [
+        "with：with + 抽象名词表方式，speak with confidence 充满信心地说。",
+        "in：in confidence 意为「秘密地、私下地」，如 tell sb. sth. in confidence。",
+        "by：不与 confidence 搭配表示方式。",
+        "for：不与 confidence 搭配表示方式。"
+      ]
+    },
+    {
+      "id": 3,
+      "sentence": "By the time we arrived, the movie ______ for twenty minutes.",
+      "options": [
+        "had been on",
+        "has been on",
+        "was on",
+        "had started"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "当我们到达时，电影已经放映了二十分钟。",
+      "grammar": "By the time + 过去时，主句用过去完成时。电影「上映」用 be on（延续性动词），不用 start（短暂性动词），因为 for twenty minutes 需要延续性动词。",
+      "optionsExplanation": [
+        "had been on：过去完成时 + 延续性动词 be on，正确表达「已经放映了多久」。",
+        "has been on：现在完成时，与 arrived 的过去时间不匹配。",
+        "was on：一般过去时，无法表达「在到达之前已经放映」的含义。",
+        "had started：过去完成时但 start 是短暂动词，不能与 for twenty minutes 连用。"
+      ]
+    },
+    {
+      "id": 4,
+      "sentence": "The committee is composed ______ twelve members from different departments.",
+      "options": [
+        "of",
+        "by",
+        "with",
+        "from"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "委员会由来自不同部门的十二名成员组成。",
+      "grammar": "be composed of 是固定搭配，意为「由...组成」。同义表达还有 consist of, be made up of。",
+      "optionsExplanation": [
+        "of：be composed of 固定搭配，表示「由...组成」。",
+        "by：不与 composed 搭配表示组成关系。",
+        "with：不与 composed 搭配表示组成关系。",
+        "from：be made from 表示「由...制成」，不与 composed 搭配。"
+      ]
+    },
+    {
+      "id": 5,
+      "sentence": "______ the difficulty of the task, they managed to complete it on time.",
+      "options": [
+        "Given",
+        "Giving",
+        "To give",
+        "Being given"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "考虑到任务的难度，他们还是设法按时完成了。",
+      "grammar": "Given 在此作介词，意为「考虑到」，后面直接接名词。Given the difficulty = Considering the difficulty。",
+      "optionsExplanation": [
+        "Given：介词「考虑到」，Given + n. 是常见结构。",
+        "Giving：现在分词，表示主动「给予」，不合句意。",
+        "To give：不定式表目的，不合句意。",
+        "Being given：被动进行时，不合句意。"
+      ]
+    },
+    {
+      "id": 6,
+      "sentence": "We need to find a solution ______ both parties can benefit.",
+      "options": [
+        "from which",
+        "by which",
+        "to which",
+        "with which"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "我们需要找到一个双方都能从中受益的解决方案。",
+      "grammar": "benefit from 是固定搭配，意为「从...中受益」。定语从句中，from 提前到关系代词 which 之前。",
+      "optionsExplanation": [
+        "from which：benefit from sth. 从中受益，from which = from the solution。",
+        "by which：不与 benefit 搭配。",
+        "to which：benefit to 用法少见，不自然。",
+        "with which：不与 benefit 搭配。"
+      ]
+    },
+    {
+      "id": 7,
+      "sentence": "The number of students who ______ interested in AI has increased dramatically.",
+      "options": [
+        "are",
+        "is",
+        "have been",
+        "were"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "对人工智能感兴趣的学生数量急剧增加。",
+      "grammar": "who 引导的定语从句修饰 students，所以从句谓语用复数 are。主句主语是 The number（单数），谓语用 has increased。",
+      "optionsExplanation": [
+        "are：定语从句主语 who 指代 students，用复数 are interested。",
+        "is：who 指代 students 是复数，不能用 is。",
+        "have been：who 指代 students，复数正确，但 been interested 表示状态更合适，且与主句时态不冲突。但 are 更简洁。",
+        "were：过去时与主句现在完成时不协调。"
+      ]
+    },
+    {
+      "id": 8,
+      "sentence": "Only after the accident ______ the importance of safety measures.",
+      "options": [
+        "did he realize",
+        "he realized",
+        "he did realize",
+        "realized he"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "只有在事故之后，他才意识到安全措施的重要性。",
+      "grammar": "Only + 状语置于句首时，主句需要部分倒装。Only after the accident + did + 主语 + 动词原形。",
+      "optionsExplanation": [
+        "did he realize：部分倒装，符合 Only + 状语置于句首的倒装规则。",
+        "he realized：正常语序，不符合 Only + 状语句首需倒装的规则。",
+        "he did realize：强调句式但未倒装，不符合语法要求。",
+        "realized he：完全倒装，不符合部分倒装的要求。"
+      ]
+    },
+    {
+      "id": 9,
+      "sentence": "She takes ______ her mother in both appearance and personality.",
+      "options": [
+        "after",
+        "up",
+        "over",
+        "off"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "她在相貌和性格上都像她的母亲。",
+      "grammar": "take after sb. 是固定短语，意为「（在外貌或性格上）像（某个长辈）」。take up 开始从事，take over 接管，take off 起飞/脱下。",
+      "optionsExplanation": [
+        "after：take after sb. 像某人（长辈），尤指外貌或性格。",
+        "up：take up 开始从事（爱好），占据（时间/空间）。",
+        "over：take over 接管，接替。",
+        "off：take off 起飞，脱下，请假。"
+      ]
+    },
+    {
+      "id": 10,
+      "sentence": "It was in this laboratory ______ the famous experiment was conducted.",
+      "options": [
+        "that",
+        "where",
+        "which",
+        "when"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "正是在这个实验室里，那个著名的实验被进行了。",
+      "grammar": "这是强调句型 It is/was + 被强调部分 + that + 其他。强调地点状语时只能用 that，不能用 where。",
+      "optionsExplanation": [
+        "that：强调句型中固定使用 that 引导（强调人时可用 who）。",
+        "where：定语从句关系副词，但此处是强调句，不能用 where。",
+        "which：定语从句关系代词，此处是强调句，不能用 which。",
+        "when：强调时间状语时也不能用 when，只能用 that。"
+      ]
+    }
+  ]
+}

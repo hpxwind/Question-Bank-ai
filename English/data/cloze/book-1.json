@@ -1,0 +1,197 @@
+{
+  "bookId": "cloze-1",
+  "bookName": "选词填空 第一册",
+  "type": "cloze",
+  "questions": [
+    {
+      "id": 1,
+      "sentence": "The company has decided to ______ a new marketing strategy to boost sales.",
+      "options": [
+        "adapt",
+        "adopt",
+        "adept",
+        "adjust"
+      ],
+      "answer": 1,
+      "sentenceTranslation": "公司决定采用一项新的营销策略来提升销售额。",
+      "grammar": "adopt 意为「采用、采纳」，常与 strategy/policy/method 搭配。adapt 意为「适应」，adept 是形容词「熟练的」，adjust 意为「调整」。",
+      "optionsExplanation": [
+        "adapt：适应，调整以适应新情况。如 adapt to the new environment。",
+        "adopt：采纳，采用。adopt a strategy 是常见搭配，表示采用某项策略。",
+        "adept：形容词，意为「熟练的、擅长的」，不能直接作动词使用。",
+        "adjust：调整，调节。adjust the volume 调节音量，不适用于「采纳策略」的语境。"
+      ]
+    },
+    {
+      "id": 2,
+      "sentence": "Despite the heavy rain, the construction work continued ______.",
+      "options": [
+        "as usual",
+        "as well",
+        "as yet",
+        "as such"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "尽管下着大雨，建筑工作照常继续进行。",
+      "grammar": "as usual 意为「像往常一样」，用于表示情况没有改变。as well 意为「也」，as yet 意为「到目前为止（多用于否定句）」，as such 意为「就其本身而论」。",
+      "optionsExplanation": [
+        "as usual：像往常一样，照常。continue as usual 表示照常继续。",
+        "as well：也，还。通常放在句末，如 I like it as well。",
+        "as yet：到目前为止（常用于否定句）。如 The plan has not been approved as yet。",
+        "as such：就其本身而论。如 He is the boss, and as such, he can decide。"
+      ]
+    },
+    {
+      "id": 3,
+      "sentence": "The professor asked the students to ______ the main points of the lecture.",
+      "options": [
+        "sum up",
+        "set up",
+        "take up",
+        "make up"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "教授要求学生们总结讲座的要点。",
+      "grammar": "sum up 意为「总结、概括」，与 main points 搭配自然。set up 意为「建立」，take up 意为「开始从事、占据」，make up 意为「编造、弥补、组成」。",
+      "optionsExplanation": [
+        "sum up：总结，概括。sum up the main points = 总结要点。",
+        "set up：建立，设立。如 set up a company 成立公司。",
+        "take up：开始从事（爱好），占据（时间/空间）。如 take up a hobby。",
+        "make up：编造、弥补、组成。如 make up a story 编故事。"
+      ]
+    },
+    {
+      "id": 4,
+      "sentence": "It is essential that every student ______ the safety regulations before entering the lab.",
+      "options": [
+        "understands",
+        "understand",
+        "understood",
+        "understanding"
+      ],
+      "answer": 1,
+      "sentenceTranslation": "每位学生在进入实验室前理解安全规定是至关重要的。",
+      "grammar": "在 It is essential/important/necessary that... 句型中，that 从句使用虚拟语气，谓语动词用 (should) + 动词原形，should 可省略。",
+      "optionsExplanation": [
+        "understands：第三人称单数形式，虚拟语气中不使用。",
+        "understand：动词原形，符合虚拟语气 (should) understand 的要求。",
+        "understood：过去式，不符合虚拟语气的要求。",
+        "understanding：现在分词，不能单独作谓语。"
+      ]
+    },
+    {
+      "id": 5,
+      "sentence": "The new policy will come into ______ at the beginning of next month.",
+      "options": [
+        "effect",
+        "affect",
+        "effort",
+        "force"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "新政策将于下月初生效。",
+      "grammar": "come into effect 是固定搭配，意为「生效」。affect 是动词「影响」，effort 意为「努力」，come into force 虽也表示「生效」但多用于法律。",
+      "optionsExplanation": [
+        "effect：come into effect 固定搭配，表示政策/规定等生效。",
+        "affect：动词，意为「影响」，不能用在 come into 之后。",
+        "effort：名词「努力」，如 make an effort，不与 come into 搭配。",
+        "force：come into force 也表示「生效」，但主要用于法律条文。"
+      ]
+    },
+    {
+      "id": 6,
+      "sentence": "She was so ______ in her book that she didn't hear the doorbell.",
+      "options": [
+        "absorbed",
+        "attracted",
+        "drawn",
+        "concentrated"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "她如此专注于读书，以至于没有听到门铃声。",
+      "grammar": "be absorbed in 是固定搭配，意为「全神贯注于」。be attracted to 意为「被吸引」，be drawn to 意为「被吸引到」，concentrate on 意为「集中注意力于」（不用被动）。",
+      "optionsExplanation": [
+        "absorbed：be absorbed in sth. 全神贯注于某事，最地道的表达。",
+        "attracted：be attracted to 被...吸引，通常指对人的吸引。",
+        "drawn：be drawn to 被吸引到，用法类似 attracted。",
+        "concentrated：concentrate 作「集中」时通常用主动 concentrate on，被动不常见。"
+      ]
+    },
+    {
+      "id": 7,
+      "sentence": "The manager insisted that the report ______ before Friday.",
+      "options": [
+        "be finished",
+        "was finished",
+        "would be finished",
+        "is finished"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "经理坚持要求报告在周五之前完成。",
+      "grammar": "insist 表示「坚持要求」时，that 从句使用虚拟语气，谓语用 (should) + 动词原形。注意：insist 表示「坚持认为（事实）」时用陈述语气。",
+      "optionsExplanation": [
+        "be finished：符合 insist + that + (should) do 的虚拟语气结构。",
+        "was finished：陈述语气过去式，不符合 insist 表「要求」的虚拟用法。",
+        "would be finished：情态动词过去式，不用于 insist 的虚拟语气从句。",
+        "is finished：一般现在时陈述语气，不符合 insist 的虚拟语气要求。"
+      ]
+    },
+    {
+      "id": 8,
+      "sentence": "The bridge connects the island ______ the mainland.",
+      "options": [
+        "to",
+        "with",
+        "by",
+        "from"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "这座桥连接了岛屿和大陆。",
+      "grammar": "connect A to B 表示「把A和B连接起来」，强调物理上的连接。connect A with B 更多表示「把A和B联系起来（抽象关联）」。",
+      "optionsExplanation": [
+        "to：connect A to B，物理连接，最适用于桥梁连接两地的场景。",
+        "with：connect A with B，更多用于抽象关联，如 connect theory with practice。",
+        "by：不与 connect 直接搭配表示连接关系。",
+        "from：不与 connect 搭配表示连接关系。"
+      ]
+    },
+    {
+      "id": 9,
+      "sentence": "Not until the teacher came in ______ the noise in the classroom.",
+      "options": [
+        "did the students stop",
+        "the students stopped",
+        "stopped the students",
+        "the students did stop"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "直到老师进来，学生们才停止了教室里的喧闹。",
+      "grammar": "Not until 置于句首时，主句需要部分倒装，即把助动词提到主语之前。正常语序：The students did not stop the noise until the teacher came in. → 倒装：Not until...did the students stop...",
+      "optionsExplanation": [
+        "did the students stop：部分倒装，符合 Not until 置于句首的语法规则。",
+        "the students stopped：正常语序，不符合 Not until 句首需要倒装的规则。",
+        "stopped the students：完全倒装，Not until 要求的是部分倒装而非完全倒装。",
+        "the students did stop：强调句式，但 Not until 句首必须倒装，此选项未倒装。"
+      ]
+    },
+    {
+      "id": 10,
+      "sentence": "I would rather you ______ about this to anyone else.",
+      "options": [
+        "didn't talk",
+        "don't talk",
+        "not talk",
+        "hadn't talked"
+      ],
+      "answer": 0,
+      "sentenceTranslation": "我宁愿你不要跟任何人谈论这件事。",
+      "grammar": "would rather 后接从句时，从句谓语用虚拟语气。表示现在或将来的愿望用一般过去时，表示过去的愿望用过去完成时。此处是对现在/将来的愿望。",
+      "optionsExplanation": [
+        "didn't talk：一般过去时，表示对现在/将来情况的虚拟，符合 would rather 从句的要求。",
+        "don't talk：一般现在时，不用于 would rather 从句的虚拟语气。",
+        "not talk：动词原形，不符合 would rather 从句的时态要求。",
+        "hadn't talked：过去完成时，用于表示对过去情况的虚拟，与句意不符。"
+      ]
+    }
+  ]
+}

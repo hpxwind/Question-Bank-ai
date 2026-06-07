@@ -1,0 +1,257 @@
+{
+  "bookId": "reading-1",
+  "bookName": "阅读理解 第一册",
+  "type": "reading",
+  "passages": [
+    {
+      "id": 1,
+      "title": "The Rise of Remote Work",
+      "difficulty": "easy",
+      "length": "medium",
+      "content": "Remote work has transformed the modern workplace dramatically over the past decade. With advances in technology, employees can now work from virtually anywhere with an internet connection. This shift has brought numerous benefits, including increased flexibility, reduced commuting time, and improved work-life balance.\n\nHowever, remote work also presents challenges. Many workers report feeling isolated from their colleagues, and the boundary between work and personal life can become blurred. Some managers worry about productivity, though studies have shown that remote workers are often more productive than their office-based counterparts.\n\nCompanies like Twitter and Shopify have announced permanent remote work policies, signaling that this trend is likely to continue. The COVID-19 pandemic accelerated the adoption of remote work, forcing organizations to adapt quickly to new ways of operating.",
+      "keyPhrases": [
+        {
+          "phrase": "remote work",
+          "meaning": "远程工作，指不限于办公室地点的工作方式"
+        },
+        {
+          "phrase": "work-life balance",
+          "meaning": "工作与生活的平衡"
+        },
+        {
+          "phrase": "feel isolated",
+          "meaning": "感到孤立，缺乏社交联系"
+        },
+        {
+          "phrase": "blurred boundary",
+          "meaning": "模糊的界限，指工作与生活难以区分"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "point": "现在完成时",
+          "explanation": "Remote work has transformed 使用现在完成时，表示过去发生的动作对现在的影响。"
+        },
+        {
+          "point": "though 引导的让步状语从句",
+          "explanation": "though studies have shown that... 表示转折让步关系。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "virtually",
+          "meaning": "几乎，实际上（副词）"
+        },
+        {
+          "word": "counterpart",
+          "meaning": "对应的人或物（名词）"
+        },
+        {
+          "word": "accelerated",
+          "meaning": "加速，促进（动词 accelerate 的过去式）"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the main advantage of remote work mentioned in the passage?",
+          "options": [
+            "Higher salary",
+            "Increased flexibility",
+            "Better office equipment",
+            "More vacation days"
+          ],
+          "answer": 1,
+          "explanation": "文章第一段明确提到 remote work 的好处包括 increased flexibility, reduced commuting time, and improved work-life balance。"
+        },
+        {
+          "id": 2,
+          "question": "According to the passage, what is a challenge of remote work?",
+          "options": [
+            "Lower internet speed",
+            "Feeling isolated from colleagues",
+            "Lack of job opportunities",
+            "Too many meetings"
+          ],
+          "answer": 1,
+          "explanation": "文章第二段指出 Many workers report feeling isolated from their colleagues 是远程工作的一个挑战。"
+        },
+        {
+          "id": 3,
+          "question": "What do studies say about remote workers' productivity?",
+          "options": [
+            "They are less productive",
+            "They are equally productive",
+            "They are often more productive",
+            "Productivity cannot be measured"
+          ],
+          "answer": 2,
+          "explanation": "文章第二段末尾提到 studies have shown that remote workers are often more productive than their office-based counterparts。"
+        },
+        {
+          "id": 4,
+          "question": "What event accelerated the adoption of remote work?",
+          "options": [
+            "The invention of smartphones",
+            "The COVID-19 pandemic",
+            "The rise of social media",
+            "The economic recession"
+          ],
+          "answer": 1,
+          "explanation": "文章最后一段明确说明 The COVID-19 pandemic accelerated the adoption of remote work。"
+        },
+        {
+          "id": 5,
+          "question": "Which companies are mentioned as having permanent remote work policies?",
+          "options": [
+            "Google and Apple",
+            "Amazon and Microsoft",
+            "Twitter and Shopify",
+            "Facebook and Netflix"
+          ],
+          "answer": 2,
+          "explanation": "文章最后一段提到 Companies like Twitter and Shopify have announced permanent remote work policies。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Enigma of Dark Matter",
+      "difficulty": "hard",
+      "length": "long",
+      "content": "In the vast expanse of the cosmos, one of the most perplexing mysteries that continues to baffle astrophysicists is the nature of dark matter. Although it cannot be directly observed—it neither emits, absorbs, nor reflects electromagnetic radiation—scientists have inferred its existence through its gravitational effects on visible matter, radiation, and the large-scale structure of the universe.\n\nThe concept of dark matter was first proposed by Swiss astronomer Fritz Zwicky in 1933. While studying the Coma Cluster of galaxies, Zwicky noticed that the galaxies were moving too fast to be held together by the gravitational pull of visible matter alone. He hypothesized the presence of dunkle Materie (dark matter) to account for this discrepancy. However, his ideas were largely ignored by the scientific community for several decades.\n\nIt wasn't until the 1970s that American astronomer Vera Rubin provided compelling evidence for dark matter. By measuring the rotation curves of spiral galaxies, Rubin demonstrated that stars at the outer edges of galaxies were orbiting just as fast as those near the center. According to Newtonian mechanics, these outer stars should have been moving much slower. The only plausible explanation was that galaxies contain far more mass than what is visible—mass that came to be known as dark matter.\n\nCurrent estimates suggest that dark matter constitutes approximately 27% of the total mass-energy content of the universe, compared to just 5% for ordinary (baryonic) matter. The remaining 68% is attributed to dark energy, an even more mysterious phenomenon driving the accelerated expansion of the universe.\n\nDespite decades of research, the fundamental nature of dark matter remains elusive. Various candidates have been proposed, including Weakly Interacting Massive Particles (WIMPs), axions, and sterile neutrinos. Numerous experiments have been conducted to detect these particles directly, but so far, none have yielded conclusive results. The search for dark matter continues to be one of the most active and exciting frontiers in modern physics.",
+      "keyPhrases": [
+        {
+          "phrase": "dark matter",
+          "meaning": "暗物质，不发光也不反射光的不可见物质，通过引力效应被推断存在"
+        },
+        {
+          "phrase": "electromagnetic radiation",
+          "meaning": "电磁辐射，包括可见光、无线电波、X射线等"
+        },
+        {
+          "phrase": "gravitational effects",
+          "meaning": "引力效应，物质之间相互吸引的作用"
+        },
+        {
+          "phrase": "rotation curves",
+          "meaning": "旋转曲线，描述星系中恒星绕中心旋转速度的图表"
+        },
+        {
+          "phrase": "baryonic matter",
+          "meaning": "重子物质，即构成可见世界的普通物质"
+        },
+        {
+          "phrase": "dark energy",
+          "meaning": "暗能量，驱动宇宙加速膨胀的神秘能量"
+        }
+      ],
+      "grammarPoints": [
+        {
+          "point": "强调句型",
+          "explanation": "It wasn't until the 1970s that... 使用 It is/was...that... 强调句型，强调时间状语。"
+        },
+        {
+          "point": "分词作状语",
+          "explanation": "While studying the Coma Cluster... 是分词短语作时间状语，省略了主语和 be 动词。"
+        },
+        {
+          "point": "虚拟语气",
+          "explanation": "these outer stars should have been moving 使用 should have done 结构，表示「本应该做而实际未做」。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "perplexing",
+          "meaning": "令人困惑的（形容词）"
+        },
+        {
+          "word": "inferred",
+          "meaning": "推断，推论（动词 infer 的过去式）"
+        },
+        {
+          "word": "discrepancy",
+          "meaning": "差异，不一致（名词）"
+        },
+        {
+          "word": "compelling",
+          "meaning": "令人信服的（形容词）"
+        },
+        {
+          "word": "plausible",
+          "meaning": "似乎合理的（形容词）"
+        },
+        {
+          "word": "elusive",
+          "meaning": "难以捉摸的，难以找到的（形容词）"
+        },
+        {
+          "word": "conclusive",
+          "meaning": "决定性的，确凿的（形容词）"
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "question": "Why can dark matter not be directly observed?",
+          "options": [
+            "It is too far away",
+            "It doesn't interact with electromagnetic radiation",
+            "It is too small to detect",
+            "It only exists in black holes"
+          ],
+          "answer": 1,
+          "explanation": "文章第一段明确说明暗物质 neither emits, absorbs, nor reflects electromagnetic radiation，因此无法被直接观测。"
+        },
+        {
+          "id": 2,
+          "question": "Who first proposed the concept of dark matter?",
+          "options": [
+            "Vera Rubin",
+            "Albert Einstein",
+            "Fritz Zwicky",
+            "Stephen Hawking"
+          ],
+          "answer": 2,
+          "explanation": "文章第二段指出 The concept of dark matter was first proposed by Swiss astronomer Fritz Zwicky in 1933。"
+        },
+        {
+          "id": 3,
+          "question": "What evidence did Vera Rubin provide for dark matter?",
+          "options": [
+            "The expansion of the universe",
+            "The rotation curves of spiral galaxies",
+            "The cosmic microwave background",
+            "The formation of black holes"
+          ],
+          "answer": 1,
+          "explanation": "文章第三段说明 Rubin demonstrated that stars at the outer edges of galaxies were orbiting just as fast as those near the center，即通过星系的旋转曲线提供了证据。"
+        },
+        {
+          "id": 4,
+          "question": "What percentage of the universe is estimated to be ordinary matter?",
+          "options": [
+            "27%",
+            "68%",
+            "5%",
+            "10%"
+          ],
+          "answer": 2,
+          "explanation": "文章第四段提到暗物质占27%，普通物质仅占 just 5%，暗能量占68%。"
+        },
+        {
+          "id": 5,
+          "question": "What is the current status of direct dark matter detection experiments?",
+          "options": [
+            "They have successfully detected WIMPs",
+            "They have been abandoned",
+            "They have not yet produced conclusive results",
+            "They have proven dark matter doesn't exist"
+          ],
+          "answer": 2,
+          "explanation": "文章最后一段说明 Numerous experiments have been conducted...but so far, none have yielded conclusive results。"
+        }
+      ]
+    }
+  ]
+}

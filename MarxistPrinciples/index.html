@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马原自助题库</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+            background: #f0f0f0;
+            color: #222;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 20px 16px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+        }
+
+        /* 文件选择 */
+        .file-selector {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .file-btn {
+            padding: 7px 18px;
+            border: 2px solid #bbb;
+            background: #fff;
+            cursor: pointer;
+            font-size: 14px;
+            font-family: inherit;
+        }
+        .file-btn:hover { border-color: #555; }
+        .file-btn.active {
+            background: #222;
+            color: #fff;
+            border-color: #222;
+        }
+
+        /* 进度信息 */
+        .progress-bar {
+            margin-bottom: 14px;
+            font-size: 13px;
+            color: #666;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* 题目卡片 */
+        .question-card {
+            background: #fff;
+            border: 1px solid #ccc;
+            padding: 22px 24px;
+        }
+        .question-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .question-num {
+            font-weight: bold;
+            font-size: 15px;
+        }
+        .question-type {
+            padding: 1px 8px;
+            font-size: 12px;
+            border: 1px solid #999;
+            color: #555;
+        }
+        .question-text {
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            white-space: pre-wrap;
+        }
+
+        /* 选择题选项 */
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        .option {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+        }
+        .option:hover { background: #f5f5f5; }
+        .option.selected {
+            background: #e0ecf8;
+            border-color: #5b8dd9;
+        }
+        .option.correct {
+            background: #d4edda;
+            border-color: #28a745;
+        }
+        .option.wrong {
+            background: #f8d7da;
+            border-color: #dc3545;
+        }
+        .option.missed {
+            background: #d4edda;
+            border-color: #28a745;
+            opacity: 0.7;
+        }
+        .option input {
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+        .option-label {
+            font-weight: bold;
+            min-width: 20px;
+            flex-shrink: 0;
+        }
+        .option-text {
+            flex: 1;
+            word-break: break-word;
+        }
+
+        /* 判断题 */
+        .judge-options {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .judge-btn {
+            flex: 1;
+            padding: 14px;
+            border: 2px solid #bbb;
+            background: #fff;
+            cursor: pointer;
+            font-size: 16px;
+            text-align: center;
+            font-family: inherit;
+        }
+        .judge-btn:hover { border-color: #555; }
+        .judge-btn.selected {
+            background: #e0ecf8;
+            border-color: #5b8dd9;
+        }
+        .judge-btn.correct {
+            background: #d4edda;
+            border-color: #28a745;
+        }
+        .judge-btn.wrong {
+            background: #f8d7da;
+            border-color: #dc3545;
+        }
+
+        /* 操作区 */
+        .actions {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .submit-btn {
+            padding: 9px 28px;
+            background: #222;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-family: inherit;
+        }
+        .submit-btn:hover { background: #444; }
+        .submit-btn:disabled {
+            background: #aaa;
+            cursor: not-allowed;
+        }
+        .result {
+            font-size: 15px;
+            font-weight: bold;
+        }
+        .result.correct { color: #1a7f37; }
+        .result.wrong { color: #cf222e; }
+
+        /* 导航 */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 16px;
+        }
+        .nav-btn {
+            padding: 8px 24px;
+            border: 1px solid #bbb;
+            background: #fff;
+            cursor: pointer;
+            font-size: 14px;
+            font-family: inherit;
+        }
+        .nav-btn:hover { background: #eee; }
+        .nav-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        /* 欢迎 */
+        .welcome {
+            text-align: center;
+            padding: 60px 20px;
+            color: #888;
+        }
+        .welcome h2 { font-size: 18px; color: #555; }
+        .welcome p { margin-top: 8px; font-size: 14px; }
+
+        /* 题号快速跳转 */
+        .quick-nav {
+            margin-top: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            justify-content: center;
+        }
+        .quick-nav-item {
+            width: 28px;
+            height: 28px;
+            border: 1px solid #ccc;
+            background: #fff;
+            cursor: pointer;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: inherit;
+        }
+        .quick-nav-item:hover { background: #eee; }
+        .quick-nav-item.answered-correct {
+            background: #d4edda;
+            border-color: #28a745;
+        }
+        .quick-nav-item.answered-wrong {
+            background: #f8d7da;
+            border-color: #dc3545;
+        }
+        .quick-nav-item.current {
+            border-color: #222;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>马原自助题库</h1>
+        <div class="file-selector" id="fileSelector"></div>
+        <div id="content"></div>
+    </div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

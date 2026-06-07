@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语题库</title>
+    <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 左侧题库导航栏 -->
+        <aside class="sidebar sidebar-books">
+            <div class="sidebar-header">
+                <h1>📖 英语题库</h1>
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <div class="nav-section-title">选词填空</div>
+                    <ul class="nav-list" id="clozeBookList">
+                        <li class="nav-empty">加载中...</li>
+                    </ul>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title">阅读理解</div>
+                    <ul class="nav-list" id="readingBookList">
+                        <li class="nav-empty">加载中...</li>
+                    </ul>
+                </div>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn btn-import" id="btnImport" title="导入题库">导入题库</button>
+                <input type="file" id="importFileInput" accept=".json" style="display:none" multiple>
+            </div>
+        </aside>
+
+        <!-- 中间题目区 -->
+        <main class="main-content" id="mainContent">
+            <div class="welcome-screen">
+                <div class="welcome-icon">📚</div>
+                <h2>欢迎使用英语题库</h2>
+                <p>请从左侧导航栏选择一个题库开始练习</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast 提示 -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/data.js?v=6"></script>
+    <script src="js/storage.js?v=6"></script>
+    <script src="js/app.js?v=6"></script>
+</body>
+</html>
